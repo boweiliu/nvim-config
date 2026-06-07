@@ -1,3 +1,6 @@
 # Local overrides
 init.local.lua
 secrets.lua
+
+# Plugins managed externally (symlinks to ~/code/*)
+pack/
